@@ -15,7 +15,7 @@ Estou construindo minha trajetória na tecnologia por meio de estudos e projetos
 
 ## 🛠️ Projetos
 
-### Temperature Control
+### [Temperature Control](https://github.com/felicetii/temperature-control)
 Aplicação desenvolvida com Python para monitoramento e registro de temperaturas.
 
 - Cadastro de equipamentos e limites individuais.
